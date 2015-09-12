@@ -15,6 +15,7 @@ author : **Arata Honda**
 "app->src->main"
 
 1. java File (java/com/dotinstall/mytravelapp01)
+
 * **InputMain.java**
 
 Screen that receives the input.
