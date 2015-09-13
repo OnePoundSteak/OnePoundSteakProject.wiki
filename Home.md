@@ -22,7 +22,7 @@ Welcome to the OnePoundSteakProject wiki!
 ****ソースの場所****
 
 app->src->main
-1. javaファイル(java/com/dotinstall/mytravelapp01)
+1. javaファイル(OnePoundSteakProject/app/src/main/java/honda/onepoundsteakproject/)
 * **InputMain.java**
 
 入力を受け取る画面。
