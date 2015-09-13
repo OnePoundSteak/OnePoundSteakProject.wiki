@@ -14,7 +14,7 @@ author : **Arata Honda**
 
 "app->src->main"
 
-1. java File (java/com/dotinstall/mytravelapp01)
+1. java File (OnePoundSteakProject/app/src/main/java/honda/onepoundsteakproject/)
 
 * **InputMain.java**
 
